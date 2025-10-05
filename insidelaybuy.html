@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laybuy Login / Sign Up</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('imail.jpg');
+      background-size: cover;
+      background-position: center;
+      background-color: #f3f3f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      color: #333;
+      font-size: 2em;
+    }
+
+    .form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    .btn {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1.2em;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #357abd;
+      transform: translateY(-3px);
+    }
+
+    .btn:active {
+      background-color: #2b6fa5;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: 85%;
+        padding: 20px;
+      }
+
+      h2 {
+        font-size: 1.5em;
+      }
+
+      .btn {
+        font-size: 1em;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Laybuy</h2>
+    
+    <form class="form" onsubmit="redirectToPage(event)">
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" required placeholder="Enter your email">
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" required placeholder="Enter your password">
+      </div>
+
+      <div class="form-group">
+        <label for="action">Select Action:</label>
+        <select id="action" required>
+          <option value="" disabled selected>-- Choose an option --</option>
+          <option value="login">Login</option>
+          <option value="signup">Sign Up</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Continue</button>
+    </form>
+  </div>
+
+  <script>
+    function redirectToPage(e) {
+      e.preventDefault(); // prevent default form submit
+      const action = document.getElementById("action").value;
+
+      if (action === "signup") {
+        window.location.href = "singUP.html"; // redirect to Sign Up
+      } else if (action === "login") {
+        window.location.href = "paypal.html"; // redirect to Login or payment
+      } else {
+        alert("Please select Login or Sign Up.");
+      }
+    }
+  </script>
+</body>
+</html>

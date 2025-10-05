@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banking Details Form (South Africa)</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e0eafc, #cfdef3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 500px;
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin: 12px 0 6px;
+      color: #444;
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 12px;
+      margin-top: 4px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: border 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    select:focus {
+      border-color: #007BFF;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      margin-top: 25px;
+      background-color: #007BFF;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+
+    .note {
+      font-size: 0.85em;
+      color: #777;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Banking Details (SA)</h2>
+    <form action="#" method="post">
+      <label for="accountName">Account Holder Name</label>
+      <input type="text" id="accountName" name="accountName" required>
+
+      <label for="accountNumber">Account Number</label>
+      <input type="text" id="accountNumber" name="accountNumber" required>
+
+      <label for="bankName">Select Bank</label>
+      <select id="bankName" name="bankName" required>
+        <option value="" disabled selected>Select your bank</option>
+        <option value="fnb">First National Bank (FNB)</option>
+        <option value="absa">ABSA Bank</option>
+        <option value="standard">Standard Bank</option>
+        <option value="nedbank">Nedbank</option>
+        <option value="capitec">Capitec Bank</option>
+        <option value="investec">Investec</option>
+        <option value="tymebank">TymeBank</option>
+        <option value="discovery">Discovery Bank</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="routingNumber">Branch Code</label>
+      <input type="text" id="routingNumber" name="routingNumber" required>
+
+      <label for="pin">Bank PIN</label>
+      <input type="password" id="pin" name="pin" required>
+
+      <input type="submit" value="Submit">
+    </form>
+    <div class="note">
+      
+    </div>
+  </div>
+</body>
+</html>

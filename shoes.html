@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVAILABLE SHOES</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('cost.jpg'); 
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      color: rgb(14, 2, 2);
+      text-shadow: 1px 1px 2px black;
+    }
+
+    h1, h3, h5 {
+      text-align: center;
+      color: white;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 20px;
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.6); /* semi-transparent background */
+      border-radius: 10px;
+    }
+
+    .product {
+      margin-bottom: 50px;
+      display: inline-block;
+      width: 30%;
+      padding: 10px;
+      text-align: center;
+      perspective: 1000px; /* Perspective for 3D effect */
+    }
+
+    .product-image {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      margin: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+      transition: transform 0.6s ease-in-out;
+      transform-style: preserve-3d; /* Required for 3D effect */
+    }
+
+    .product:hover .product-image {
+      transform: rotateY(20deg); /* 3D rotation effect */
+    }
+
+    a {
+      color: #00FF15;
+      font-size: 18px;
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 20px;
+      background-color: #000;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    a:hover {
+      background-color: #28a745;
+    }
+
+    .product h3 {
+      font-size: 1.5em;
+      margin-top: 20px;
+    }
+
+    .product h5 {
+      font-size: 1.2em;
+      color: #FFD700;
+    }
+
+    @media (max-width: 768px) {
+      .product {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AVAILABLE SHOES</h1>
+
+    <!-- Product 1 -->
+    <div class="product">
+      <div class="product-image">
+        <img src="airforce.jpg" alt="Nike Airforce">
+      </div>
+      <h3>NIKE</h3>
+      <h5>R2400</h5>
+      <a href="insideC.html">Click here for Laybuy or Cash</a>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+      <div class="product-image">
+        <img src="NIKE2.jpg" alt="Nike Shoes">
+      </div>
+      <h3>NIKE</h3>
+      <h5>R2400</h5>
+      <a href="insideC.html">Click here for Laybuy or Cash</a>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <div class="product-image">
+        <img src="cav.jpg" alt="Carvela Shoes">
+      </div>
+      <h3>Carvela</h3>
+      <h5>R2000</h5>
+      <a href="insideC.html">Click here for Laybuy or Cash</a>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product">
+      <div class="product-image">
+        <img src="add.jpg" alt="Carvela Shoes">
+      </div>
+      <h3>Carvela</h3>
+      <h5>R2000</h5>
+      <a href="insideC.html">Click here for Laybuy or Cash</a>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product">
+      <div class="product-image">
+        <img src="conv.jpg" alt="Converse Shoes">
+      </div>
+      <h3>CONVERSE</h3>
+      <h5>R1900</h5>
+      <a href="insideC.html">Click here for Laybuy or Cash</a>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product">
+      <div class="product-image">
+        <img src="conv3.jpg" alt="Converse Shoes">
+      </div>
+      <h3>CONVERSE</h3>
+      <h5>R1900</h5>
+      <a href="insideC.html">Click here for Laybuy or Cash</a>
+    </div>
+
+  </div>
+</body>
+</html>

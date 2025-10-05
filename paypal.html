@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Payment Method</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f3f3;
+      background-image: url('card.jpg');
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .payment-option {
+      text-align: left;
+      margin: 15px 0;
+    }
+
+    .payment-option input {
+      margin-right: 10px;
+    }
+
+    .payment-option label {
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .btn {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 20px;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+
+    .btn:hover {
+      background-color: #357abd;
+    }
+
+    .submit-section {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Choose your payment method</h2>
+    
+    <div class="payment-option">
+      <input type="radio" id="paypal" name="payment_method" value="paypal">
+      <label for="paypal">PayPal</label>
+    </div>
+    
+    <div class="payment-option">
+      <input type="radio" id="card" name="payment_method" value="card">
+      <label for="card">Credit/Debit Card</label>
+    </div>
+
+    <!-- PayPal Submit Button -->
+    <div id="paypal-form" class="submit-section">
+      <form action="paypal.html" method="POST">
+        <a href="payypal.html">continue</a>
+      </form>
+    </div>
+
+    <!-- Card Submit Button -->
+    <div id="card-form" class="submit-section">
+      <form action="card.html" method="POST">
+        <a href="pay.html">continue</a>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const radioButtons = document.querySelectorAll('input[name="payment_method"]');
+    const paypalForm = document.getElementById("paypal-form");
+    const cardForm = document.getElementById("card-form");
+
+    radioButtons.forEach(radio => {
+      radio.addEventListener("change", function () {
+        if (this.value === "paypal") {
+          paypalForm.style.display = "block";
+          cardForm.style.display = "none";
+        } else if (this.value === "card") {
+          cardForm.style.display = "block";
+          paypalForm.style.display = "none";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

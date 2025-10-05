@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MPHO's Online Store</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('15i.jpg'); 
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-shadow: 1px 1px 2px rgb(185, 25, 25);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+
+    h2 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    }
+
+    .product {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+      margin-bottom: 40px;
+      text-align: center;
+      width: 80%;
+      max-width: 350px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .product img:hover {
+      transform: scale(1.05); /* Slight zoom effect */
+    }
+
+    .product h3 {
+      font-size: 1.8em;
+      color: #FFD700;
+      margin-bottom: 10px;
+    }
+
+    .product h4 {
+      font-size: 1.5em;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .product a {
+      color: blue;
+      font-size: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .product a:hover {
+      color: #00FF00; /* Green hover effect */
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 20px;
+      }
+
+      .product {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>AVAILABLE IPHONES</h2>
+
+  <div class="product">
+    <img src="ip2.jpg" alt="iPhone 12 Pro">
+    <h3>IPHONE 12 PRO</h3>
+    <h4>R5000</h4>
+    <h9>sold out</h9>
+    <a href="insideC.html">Click here for Laybuy or Cash</a>
+  </div>
+
+  <div class="product">
+    <img src="ip3.4.webp" alt="iPhone 14 Pro">
+    <h3>IPHONE 14 PRO</h3>
+    <h4>R6500</h4>
+    <a href="insideC.html">Click here for Laybuy or Cash</a>
+  </div>
+
+</body>
+</html>
